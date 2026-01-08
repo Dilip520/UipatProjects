@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Send Email",
+      "activityId": "SendEmailConnections_3",
+      "resource": "Connection",
+      "key": "ee765375-497c-4d77-8a45-25d22933f0a4",
+      "id": "Connectionee765375-497c-4d77-8a45-25d22933f0a4ee765375-497c-4d77-8a45-25d22933f0a4False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "ee765375-497c-4d77-8a45-25d22933f0a4",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-gmail",
+        "UseConnectionService": "True"
+      }
+    }
+  ]
+}
